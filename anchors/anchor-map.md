@@ -35,6 +35,8 @@
 
 ---
 
+> **权威版本地路径**：`D://luban04-workspace//experiment-sentinel//anchors//anchor-map.md`（本仓）。GitHub: https://github.com/jamesjen627-cyber114514/experiment-sentinel （commit 0d5bc4c）。D 盘根目录的 `哨点-锚点图.md` 为前版快照。
+
 ## 回写记录
 
 - 2026-12-11 22:0x：初版建立。demo 首轮派两条线（AN-01/02/03 合并为"考核与信任"、AN-04/05 合并为"架构与约束"）。
