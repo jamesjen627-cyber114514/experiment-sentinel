@@ -32,7 +32,7 @@
 
 | ID | 状态 | 缺口 | 来源（独立来源标记） | 验活证据 | 分型 |
 |---|---|---|---|---|---|
-| EM-01 | P 挂起 | **节点间无互派、无共享 thread**：ub_dispatch 是指挥单一派单入口，节点之间不 handoff、不共享进度。外部已有成熟机制：group bot chats（2–6 bots/thread、one owner per stage、visible handoffs、只在判断时拉人） | **luban issue#1**（独立来源）+ 本节点 WebFetch 实查 https://www.derringtoncollaborativeai.com/briefing/grokbot-agent-team-playbook 逐字吻合；文中明确 group chats 属 xAI 官方文档、非 Lauren 个人方法 | 观察卡第1条判"🟡半有"；luban 未实际改动 ub_dispatch | [机制] 能力型（我们无、他们有） |
+| EM-01 | P 挂起（**已试验，结论见下**） | **节点间无互派、无共享 thread**：ub_dispatch 是指挥单一派单入口，节点之间不 handoff、不共享进度。外部已有成熟机制：group bot chats（2–6 bots/thread、one owner per stage、visible handoffs、只在判断时拉人） | **luban issue#1**（独立来源）+ 本节点 WebFetch 实查 https://www.derringtoncollaborativeai.com/briefing/grokbot-agent-team-playbook 逐字吻合；文中明确 group chats 属 xAI 官方文档、非 Lauren 个人方法 | 观察卡第1条判"🟡半有"；**本节点通信试验已实测**（experiments/comm-trial/RESULT.md）：3 agent 共享 board + 只给目标 → 自发分工+可见 handoff+人零干预，机制成立；但载体是共享状态层不是 IM 群。**仍不实施**——改 ub_dispatch 是拍板类 | [机制] 能力型（我们无、他们有） |
 | EM-02 | 已并入筛选卡 | **"缺口还活着吗"是独立判据**：v0.3 解决了缺口从哪来，没解决浮现的可能是历史残影 | luban issue#1（独立来源） | luban 扫 198 条判 19 缺口，18 条是已修复老事故；真信号仅 1 条 | [机制] 执行型 → 已落筛选卡 v0.3.1 |
 
 > **边界（luban issue#1 明确）**：EM-01 只登记不实施——改 ub_dispatch 是方向转向，属拍板类，指挥未授权。本节点不擅自改体系通信机制。
